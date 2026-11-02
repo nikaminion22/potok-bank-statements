@@ -1,0 +1,2 @@
+﻿date;account;currency;amount;counterparty;description;external_id;kind
+31.09.2026;DEMO-RUB-01;RUB;1200;Мастерская;Проверить дату;bad-date;external

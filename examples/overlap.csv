@@ -1,0 +1,12 @@
+﻿date;account;currency;amount;counterparty;description;external_id;kind
+2026-09-03;DEMO-RUB-01;RUB;297300;Студия «Контур»;Оплата проекта;demo-9-3;external
+2026-09-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-9-8;external
+2026-09-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-9-12;external
+2026-09-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-9-17;external
+2026-09-21;DEMO-RUB-01;RUB;85900;Мастерская «Форма»;Оплата договора;demo-9-21;external
+2026-09-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-9-25;external
+2026-09-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-9;transfer
+2026-09-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-9;transfer
+2026-09-04;DEMO-EUR-01;EUR;1200;Example Studio;Service payment;eur-1;external
+2026-09-14;DEMO-EUR-01;EUR;-89;Cloud Example;Subscription;eur-2;external
+2026-09-26;DEMO-RUB-01;RUB;13500;Студия «Контур»;Доплата проекта;new-26;external

@@ -1,0 +1,51 @@
+﻿date;account;currency;amount;counterparty;description;external_id;kind
+2026-04-03;DEMO-RUB-01;RUB;248800;Студия «Контур»;Оплата проекта;demo-4-3;external
+2026-04-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-4-8;external
+2026-04-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-4-12;external
+2026-04-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-4-17;external
+2026-04-21;DEMO-RUB-01;RUB;75400;Мастерская «Форма»;Оплата договора;demo-4-21;external
+2026-04-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-4-25;external
+2026-04-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-4;transfer
+2026-04-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-4;transfer
+2026-05-03;DEMO-RUB-01;RUB;258500;Студия «Контур»;Оплата проекта;demo-5-3;external
+2026-05-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-5-8;external
+2026-05-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-5-12;external
+2026-05-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-5-17;external
+2026-05-21;DEMO-RUB-01;RUB;77500;Мастерская «Форма»;Оплата договора;demo-5-21;external
+2026-05-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-5-25;external
+2026-05-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-5;transfer
+2026-05-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-5;transfer
+2026-06-03;DEMO-RUB-01;RUB;268200;Студия «Контур»;Оплата проекта;demo-6-3;external
+2026-06-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-6-8;external
+2026-06-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-6-12;external
+2026-06-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-6-17;external
+2026-06-21;DEMO-RUB-01;RUB;79600;Мастерская «Форма»;Оплата договора;demo-6-21;external
+2026-06-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-6-25;external
+2026-06-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-6;transfer
+2026-06-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-6;transfer
+2026-07-03;DEMO-RUB-01;RUB;277900;Студия «Контур»;Оплата проекта;demo-7-3;external
+2026-07-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-7-8;external
+2026-07-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-7-12;external
+2026-07-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-7-17;external
+2026-07-21;DEMO-RUB-01;RUB;81700;Мастерская «Форма»;Оплата договора;demo-7-21;external
+2026-07-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-7-25;external
+2026-07-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-7;transfer
+2026-07-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-7;transfer
+2026-08-03;DEMO-RUB-01;RUB;287600;Студия «Контур»;Оплата проекта;demo-8-3;external
+2026-08-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-8-8;external
+2026-08-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-8-12;external
+2026-08-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-8-17;external
+2026-08-21;DEMO-RUB-01;RUB;83800;Мастерская «Форма»;Оплата договора;demo-8-21;external
+2026-08-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-8-25;external
+2026-08-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-8;transfer
+2026-08-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-8;transfer
+2026-09-03;DEMO-RUB-01;RUB;297300;Студия «Контур»;Оплата проекта;demo-9-3;external
+2026-09-08;DEMO-RUB-01;RUB;-97000;Команда;Выплата вознаграждения;demo-9-8;external
+2026-09-12;DEMO-RUB-01;RUB;-42000;Пространство «Линия»;Аренда офиса;demo-9-12;external
+2026-09-17;DEMO-RUB-01;RUB;-7900;Облако;Облачные сервисы;demo-9-17;external
+2026-09-21;DEMO-RUB-01;RUB;85900;Мастерская «Форма»;Оплата договора;demo-9-21;external
+2026-09-25;DEMO-RUB-01;RUB;-1100;Банк «Пример»;Комиссия;demo-9-25;external
+2026-09-22;DEMO-RUB-01;RUB;-30000;Свой резерв;Перевод на резерв;demo-out-9;transfer
+2026-09-22;DEMO-RUB-02;RUB;30000;Основной счёт;Перевод с основного;demo-in-9;transfer
+2026-09-04;DEMO-EUR-01;EUR;1200;Example Studio;Service payment;eur-1;external
+2026-09-14;DEMO-EUR-01;EUR;-89;Cloud Example;Subscription;eur-2;external

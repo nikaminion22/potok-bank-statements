@@ -1,0 +1,8 @@
+* text=auto
+*.pdf binary
+*.xlsx binary
+*.xls binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.cmd text eol=crlf

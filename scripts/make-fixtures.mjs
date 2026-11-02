@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';
+import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
+const book=Workbook.create();
+const sheet=book.worksheets.add('Выписка');
+sheet.getRange('A1:H3').values=[['date','account','currency','amount','counterparty','description','external_id','kind'],[new Date('2026-09-01T00:00:00Z'),'DEMO-RUB-01','RUB',14500,'Пример','Оплата','xlsx-1','external'],[new Date('2026-09-02T00:00:00Z'),'DEMO-RUB-01','RUB',-890,'Сервис','Подписка','xlsx-2','external']];
+sheet.getRange('A2:A3').setNumberFormat('dd.mm.yyyy');
+sheet.getRange('D2:D3').setNumberFormat('#,##0.00');
+sheet.getRange('A1:H3').format.columnWidth=22;
+sheet.getRange('A1:H1').format.font={bold:true};
+sheet.freezePanes.freezeRows(1);sheet.showGridLines=false;
+book.recalculate();
+await(await SpreadsheetFile.exportXlsx(book)).save('examples/template.xlsx');
+const image=await book.render({sheetName:'Выписка',range:'A1:H3',scale:1,format:'png'});
+await fs.mkdir('tmp',{recursive:true});await fs.writeFile('tmp/xlsx-template.png',new Uint8Array(await image.arrayBuffer()));
