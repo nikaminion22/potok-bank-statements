@@ -75,7 +75,7 @@ class TelegramAdapter:
         if text.startswith('/start ') and len(text.split())==2:
             try:
                 self.service.consume_pair_code(text.split()[1],user['id'])
-                reply='Готово. Telegram привязан к вашему пространству. Отправьте выписку файлом — я верну Excel накопленной истории.'
+                reply='Готово. Telegram привязан к вашему пространству. Пришлите файл выписки. В ответ вы получите всю историю операций в Excel.'
             except ValueError as exc:
                 reply=str(exc)
             self.api.call('sendMessage',{'chat_id':chat['id'],'text':reply})
@@ -87,7 +87,7 @@ class TelegramAdapter:
                 document={**message['photo'][-1],'file_name':'photo.jpg'}
             if document:
                 if document.get('file_size',0)>MAX_BYTES:
-                    self.api.call('sendMessage',{'chat_id':chat['id'],'text':'Лимит файла — 10 МБ. Разделите выписку.'})
+                    self.api.call('sendMessage',{'chat_id':chat['id'],'text':'Файл должен быть не больше 10 МБ. Разделите выписку.'})
                 else:
                     try:
                         content=self.api.download(document['file_id'])

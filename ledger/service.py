@@ -138,7 +138,7 @@ class Service:
     def category(self, tenant, name, category_id=None):
         name = str(name).strip()
         if not name or len(name) > 60:
-            raise ValueError('Название категории: 1–60 символов.')
+            raise ValueError('Название категории: 1-60 символов.')
         with self.store.connect() as db:
             if category_id is None:
                 db.execute('INSERT INTO categories(tenant,name) VALUES (?,?)', (tenant, name))

@@ -20,7 +20,7 @@ def load_env():
 
 def main():
     load_env()
-    parser=argparse.ArgumentParser(description='Поток — локальная первая версия')
+    parser=argparse.ArgumentParser(description='Локальная версия «Потока»')
     parser.add_argument('--db',default=str(ROOT/'data'/'ledger.sqlite3'))
     sub=parser.add_subparsers(dest='command',required=True)
     serve=sub.add_parser('serve');serve.add_argument('--port',type=int,default=8765);serve.add_argument('--demo',action='store_true')

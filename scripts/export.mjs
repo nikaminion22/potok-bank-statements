@@ -32,13 +32,13 @@ const summary = sheet('Обзор', 'Поток · '+data.client,
 summary.getRange('A3').values=[['Снимок базы: '+data.generated+' · Внешнее движение отдельно от собственных переводов']];
 summary.getRange('A3:G3').format.font={name:'Arial',size:10,italic:true,color:'#687A75'};
 summary.tabColor='#224D45';
-if(Object.keys(data.totals).length) summary.getRange(`B6:G${5+Object.keys(data.totals).length}`).setNumberFormat('#,##0.00;(#,##0.00);"–"');
+if(Object.keys(data.totals).length) summary.getRange(`B6:G${5+Object.keys(data.totals).length}`).setNumberFormat('#,##0.00;(#,##0.00);"-"');
 const tx=sheet('Операции','Накопленная история операций',
  ['ID','Дата','Счёт','Валюта','Сумма','Контрагент','Назначение','Категория','Тип','Банковский ID','Файл ID','Строка'],
  data.transactions.map(t=>[t.id,new Date(t.date+'T00:00:00Z'),t.account,t.currency,t.amount_minor/100,t.counterparty,t.description,t.category,t.is_transfer?'Свой перевод':'Внешняя',t.external_id||'',t.import_id,t.line]),
  [10,15,24,12,20,28,64,24,21,24,30,10]);
-tx.getRange('A3').values=[['Источник — база операций. Категории редактируются в системе; обратный импорт этого отчёта не поддержан.']];
-if(data.transactions.length){tx.getRange(`B6:B${data.transactions.length+5}`).setNumberFormat('yyyy-mm-dd');tx.getRange(`E6:E${data.transactions.length+5}`).setNumberFormat('#,##0.00;(#,##0.00);"–"');tx.getRange(`G6:G${data.transactions.length+5}`).format.wrapText=true;tx.getRange(`A6:L${data.transactions.length+5}`).format.rowHeight=32;}
+tx.getRange('A3').values=[['Отчёт собран из базы операций. Меняйте категории в приложении. Загрузить отчёт обратно нельзя.']];
+if(data.transactions.length){tx.getRange(`B6:B${data.transactions.length+5}`).setNumberFormat('yyyy-mm-dd');tx.getRange(`E6:E${data.transactions.length+5}`).setNumberFormat('#,##0.00;(#,##0.00);"-"');tx.getRange(`G6:G${data.transactions.length+5}`).format.wrapText=true;tx.getRange(`A6:L${data.transactions.length+5}`).format.rowHeight=32;}
 const review=sheet('Проверка','Строки и документы на проверке', ['ID','Файл','Строка','Причина','Исходные данные'], data.reviews.map(r=>[r.id,r.filename,r.line||'Документ',r.reason,r.raw]),[10,32,14,78,80]);
 review.getRange('A3').values=[['Эти записи исключены из итогов до подтверждения. Очередь показана для всей истории клиента.']];
 if(data.reviews.length){review.getRange(`D6:E${data.reviews.length+5}`).format.wrapText=true;review.getRange(`D6:E${data.reviews.length+5}`).format.autofitRows();}
